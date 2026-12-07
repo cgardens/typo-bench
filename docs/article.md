@@ -1,5 +1,7 @@
 # Your LLM can read your typos. What does that cost?
 
+Blog URL: https://blog.cgardens.dev/p/typo-bench
+
 I type quickly. Sometimes badly. LLMs usually understand what I meant anyway.
 
 Hand a person a paragraph full of typos and I'd expect them to slow down, reread, and eventually start guessing. They might also judge the person who wrote it a little harshly. I didn't run a human study, but that intuition prompted a question: when an LLM still gets the answer right, is it also paying a price to decipher the text?
