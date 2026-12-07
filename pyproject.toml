@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "typo-bench"
+version = "0.1.0"
+description = "Measure the token tax of typos with fixed, replayable prompts"
+requires-python = ">=3.10"
+dependencies = []
+license = {text = "MIT"}
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.8,<4"]
+
+[project.scripts]
+typo-bench = "typo_bench:main"
+
+[tool.setuptools]
+py-modules = ["typo_bench", "run_records", "codex_adapter", "claude_adapter", "openrouter_adapter", "summarize"]

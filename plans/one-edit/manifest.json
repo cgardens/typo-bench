@@ -1,0 +1,20 @@
+{
+  "schema_version": 2,
+  "rates": [
+    0.0,
+    1.0
+  ],
+  "repeats": 2,
+  "seed": 103,
+  "operation": "mixed",
+  "edits_per_word": 1,
+  "question_count": 24,
+  "trial_count": 96,
+  "corruption_scope": "prompt_only",
+  "request_plan_sha256": "be614c43eea9bd60355a8a288d3d128e172287c486ff6a4bf50459ce3bb13657",
+  "dataset_snapshot_sha256": "10f9496ed310f196d168c986ae7b8a7f18e24fd73dd3e71e610da36c59cfa72d",
+  "status": "saved_plan",
+  "scorer": "lenient",
+  "historical_scorer": "terminal-period",
+  "note": "Exact historical inputs. New runs use generous final-number grading; historical scores are not rewritten."
+}

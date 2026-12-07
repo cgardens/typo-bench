@@ -1,0 +1,109 @@
+panel,model,company,harness,effort,anomaly,rate,n,errors,mean_output_tokens,paired_output_token_ratio,paired_all_reported_output_token_ratio
+one-edit,gpt-5.6-luna,OpenAI,Codex,medium,False,0.0,48,0,92.54166666666667,1.0,
+one-edit,gpt-5.6-luna,OpenAI,Codex,medium,False,1.0,48,0,151.95833333333334,1.6420531292210716,
+one-edit,gpt-6-luna,OpenAI,Codex,medium,True,0.0,48,0,5.333333333333333,1.0,
+one-edit,gpt-6-luna,OpenAI,Codex,medium,True,1.0,48,0,26.625,4.9921875,
+one-edit,gpt-6-sol,OpenAI,Codex,medium,False,0.0,48,0,72.79166666666667,1.0,
+one-edit,gpt-6-sol,OpenAI,Codex,medium,False,1.0,48,0,96.85416666666667,1.3305666857469949,
+one-edit,gpt-6.1-sol,OpenAI,Codex,medium,False,0.0,48,0,51.270833333333336,1.0,
+one-edit,gpt-6.1-sol,OpenAI,Codex,medium,False,1.0,48,0,64.47916666666667,1.2576188541243396,
+one-edit,gpt-6.1-terra,OpenAI,Codex,medium,False,0.0,48,0,52.729166666666664,1.0,
+one-edit,gpt-6.1-terra,OpenAI,Codex,medium,False,1.0,48,0,67.41666666666667,1.2785460292374555,
+one-edit,gpt-6.2-astra,OpenAI,Codex,medium,False,0.0,48,0,25.75,1.0,
+one-edit,gpt-6.2-astra,OpenAI,Codex,medium,False,1.0,48,0,31.166666666666668,1.2103559870550162,
+one-edit,gpt-6.2-sol,OpenAI,Codex,medium,False,0.0,48,0,29.125,1.0,
+one-edit,gpt-6.2-sol,OpenAI,Codex,medium,False,1.0,48,0,34.395833333333336,1.1809728183118742,
+three-edits,gpt-5.6-luna,OpenAI,Codex,medium,False,0.0,24,0,92.875,1.0,
+three-edits,gpt-5.6-luna,OpenAI,Codex,medium,False,0.4,24,0,310.2083333333333,3.3400628084342756,
+three-edits,gpt-5.6-luna,OpenAI,Codex,medium,False,0.8,24,0,547.4166666666666,5.89412292507851,
+three-edits,gpt-5.6-luna,OpenAI,Codex,medium,False,1.0,24,0,1374.625,14.800807537012114,
+three-edits,gpt-6-luna,OpenAI,Codex,medium,True,0.0,24,0,5.333333333333333,1.0,
+three-edits,gpt-6-luna,OpenAI,Codex,medium,True,0.4,24,0,8.833333333333334,1.65625,
+three-edits,gpt-6-luna,OpenAI,Codex,medium,True,0.8,24,0,65.16666666666667,12.21875,
+three-edits,gpt-6-luna,OpenAI,Codex,medium,True,1.0,24,0,298,55.875,
+three-edits,gpt-6.1-terra,OpenAI,Codex,medium,False,0.0,24,0,58.125,1.0,
+three-edits,gpt-6.1-terra,OpenAI,Codex,medium,False,0.4,24,0,93.29166666666667,1.6050179211469533,
+three-edits,gpt-6.1-terra,OpenAI,Codex,medium,False,0.8,24,0,126.91666666666667,2.1835125448028676,
+three-edits,gpt-6.1-terra,OpenAI,Codex,medium,False,1.0,24,0,227.29166666666666,3.910394265232975,
+three-edits,gpt-6.2-astra,OpenAI,Codex,medium,False,0.0,24,0,26.958333333333332,1.0,
+three-edits,gpt-6.2-astra,OpenAI,Codex,medium,False,0.4,24,0,47.958333333333336,1.7789799072642967,
+three-edits,gpt-6.2-astra,OpenAI,Codex,medium,False,0.8,24,0,62.583333333333336,2.321483771251932,
+three-edits,gpt-6.2-astra,OpenAI,Codex,medium,False,1.0,24,0,77.58333333333333,2.8778979907264297,
+three-edits,gpt-6.2-sol,OpenAI,Codex,medium,False,0.0,24,0,28.625,1.0,
+three-edits,gpt-6.2-sol,OpenAI,Codex,medium,False,0.4,24,0,68.58333333333333,2.395924308588064,
+three-edits,gpt-6.2-sol,OpenAI,Codex,medium,False,0.8,24,0,101,3.5283842794759823,
+three-edits,gpt-6.2-sol,OpenAI,Codex,medium,False,1.0,24,0,152.125,5.314410480349345,
+one-edit,claude-haiku-5-5,Anthropic,Claude Code,medium,False,0.0,48,0,196.14583333333334,1.0,
+one-edit,claude-haiku-5-5,Anthropic,Claude Code,medium,False,1.0,48,0,384.125,1.958364312267658,
+one-edit,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,0.0,48,0,438.75,1.0,
+one-edit,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,1.0,48,0,833.4791666666666,1.899667616334283,
+one-edit,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,0.0,48,0,133.75,1.0,
+one-edit,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,1.0,48,0,197.54166666666666,1.4769470404984424,
+one-edit,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,0.0,48,0,264.2083333333333,1.0,
+one-edit,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,1.0,48,0,330.5625,1.2511433527834726,
+one-edit,claude-opus-5-5,Anthropic,Claude Code,medium,False,0.0,48,0,100.5,1.0,
+one-edit,claude-opus-5-5,Anthropic,Claude Code,medium,False,1.0,48,0,117.60416666666667,1.1701907131011609,
+one-edit,claude-fable-5-2,Anthropic,Claude Code,medium,False,0.0,48,0,53.833333333333336,1.0,
+one-edit,claude-fable-5-2,Anthropic,Claude Code,medium,False,1.0,48,0,108.79166666666667,2.0208978328173375,
+three-edits,claude-haiku-5-5,Anthropic,Claude Code,medium,False,0.0,24,0,200.625,1.0,
+three-edits,claude-haiku-5-5,Anthropic,Claude Code,medium,False,0.4,24,0,889.5,4.433644859813084,
+three-edits,claude-haiku-5-5,Anthropic,Claude Code,medium,False,0.8,23,1,1749.7391304347825,8.746794175179309,
+three-edits,claude-haiku-5-5,Anthropic,Claude Code,medium,False,1.0,18,6,2429.6111111111113,11.379911527452512,
+three-edits,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,0.0,24,0,454.5,1.0,
+three-edits,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,0.4,24,0,2513.25,5.52970297029703,
+three-edits,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,0.8,24,0,4667.625,10.26980198019802,
+three-edits,claude-haiku-4-5-20251001,Anthropic,Claude Code,default,False,1.0,24,0,4103,9.027502750275028,
+three-edits,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,0.0,24,0,139.79166666666666,1.0,
+three-edits,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,0.4,24,0,347.0416666666667,2.482563338301043,
+three-edits,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,0.8,24,0,525.1666666666666,3.7567809239940386,
+three-edits,claude-sonnet-5-5,Anthropic,Claude Code,medium,False,1.0,24,0,981.5,7.021162444113264,
+three-edits,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,0.0,24,0,261.25,1.0,
+three-edits,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,0.4,23,1,559.2608695652174,2.1219069613988784,
+three-edits,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,0.8,24,0,962.4166666666666,3.6838915470494418,
+three-edits,claude-sonnet-4-6,Anthropic,Claude Code,medium,False,1.0,19,5,1720.0526315789473,6.611571919886709,
+three-edits,claude-opus-5-5,Anthropic,Claude Code,medium,False,0.0,24,0,103.625,1.0,
+three-edits,claude-opus-5-5,Anthropic,Claude Code,medium,False,0.4,24,0,153.125,1.4776839565741857,
+three-edits,claude-opus-5-5,Anthropic,Claude Code,medium,False,0.8,24,0,221.66666666666666,2.139123441897869,
+three-edits,claude-opus-5-5,Anthropic,Claude Code,medium,False,1.0,24,0,297.5416666666667,2.871330920788098,
+three-edits,claude-fable-5-2,Anthropic,Claude Code,medium,False,0.0,24,0,49.916666666666664,1.0,
+three-edits,claude-fable-5-2,Anthropic,Claude Code,medium,False,0.4,24,0,184.83333333333334,3.702838063439065,
+three-edits,claude-fable-5-2,Anthropic,Claude Code,medium,False,0.8,24,0,247.54166666666666,4.959098497495827,
+three-edits,claude-fable-5-2,Anthropic,Claude Code,medium,False,1.0,24,0,423.2083333333333,8.478297161936561,
+one-edit,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,0.0,48,0,206.72916666666666,1.0,1.0
+one-edit,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,1.0,48,0,752.6666666666666,3.6408344250730624,3.6408344250730624
+one-edit,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,0.0,48,0,237.33333333333334,1.0,1.0
+one-edit,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,1.0,48,0,274.9375,1.1584445224719102,1.1584445224719102
+one-edit,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,0.0,47,1,184.4255319148936,1.0,1.0
+one-edit,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,1.0,48,0,263.5833333333333,1.4412782648823257,1.4412782648823257
+one-edit,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,0.0,45,3,131.0222222222222,1.0,1.0
+one-edit,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,1.0,46,2,146.7173913043478,1.1398944879024924,1.1398944879024924
+three-edits,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,0.0,24,0,214.54166666666666,1.0,1.0
+three-edits,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,0.4,23,1,2432.0434782608695,11.225566927553682,11.225566927553682
+three-edits,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,0.8,19,5,5023.684210526316,22.213171980451477,29.771875643401277
+three-edits,deepseek/deepseek-v4.1-flash-1017,DeepSeek,OpenRouter API,high,False,1.0,9,15,6494.333333333333,28.978185423896875,53.168411672978394
+three-edits,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,0.0,24,0,231.125,1.0,1.0
+three-edits,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,0.4,24,0,1332.5416666666667,5.765458806562106,5.765458806562106
+three-edits,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,0.8,23,1,3634.1739130434785,15.67923466516601,18.022354425815756
+three-edits,qwen/qwen4-35b-a3b,Alibaba / Qwen,OpenRouter API,high,False,1.0,14,10,2688.5714285714284,12.422442244224422,36.322336398053004
+three-edits,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,0.0,24,0,194.70833333333334,1.0,1.0
+three-edits,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,0.4,23,1,351.30434782608694,1.7653484815381255,1.7653484815381255
+three-edits,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,0.8,23,1,757.9130434782609,3.779705117085863,3.779705117085863
+three-edits,moonshotai/kimi-k3.1-pro,Moonshot / Kimi,OpenRouter API,high,False,1.0,21,3,1082.8095238095239,5.34406580493537,5.34406580493537
+three-edits,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,0.0,24,0,132.83333333333334,1.0,1.0
+three-edits,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,0.4,24,0,174.54166666666666,1.3139899623588456,1.3139899623588456
+three-edits,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,0.8,24,0,402.8333333333333,3.0326223337515685,3.0326223337515685
+three-edits,z-ai/glm-5.4,Z.ai / GLM,OpenRouter API,high,False,1.0,24,0,1401.7916666666667,10.553011292346298,10.553011292346298
+one-edit,gpt-6-luna,OpenAI,Codex,high,False,0.0,48,0,96.54166666666667,1.0,
+one-edit,gpt-6-luna,OpenAI,Codex,high,False,1.0,48,0,167.875,1.7388864911523523,
+three-edits,gpt-6.1-terra,OpenAI,Codex,high,False,0.0,24,0,55.083333333333336,1.0,
+three-edits,gpt-6.1-terra,OpenAI,Codex,high,False,0.4,24,0,124.20833333333333,2.254916792738275,
+three-edits,gpt-6.1-terra,OpenAI,Codex,high,False,0.8,24,0,167.95833333333334,3.0491679273827534,
+three-edits,gpt-6.1-terra,OpenAI,Codex,high,False,1.0,24,0,258.125,4.686081694402421,
+three-edits,gpt-5.6-luna,OpenAI,Codex,high,False,0.0,24,0,101.04166666666667,1.0,
+three-edits,gpt-5.6-luna,OpenAI,Codex,high,False,0.4,24,0,504.9166666666667,4.9971134020618555,
+three-edits,gpt-5.6-luna,OpenAI,Codex,high,False,0.8,24,0,1105.4166666666667,10.94020618556701,
+three-edits,gpt-5.6-luna,OpenAI,Codex,high,False,1.0,23,1,1910.4782608695652,18.883111302105714,
+three-edits,gpt-6.2-sol,OpenAI,Codex,low,False,0.0,24,0,17.625,1.0,
+three-edits,gpt-6.2-sol,OpenAI,Codex,low,False,0.4,24,0,37.958333333333336,2.1536643026004727,
+three-edits,gpt-6.2-sol,OpenAI,Codex,low,False,0.8,24,0,60.875,3.4539007092198584,
+three-edits,gpt-6.2-sol,OpenAI,Codex,low,False,1.0,24,0,110.79166666666667,6.286052009456265,
