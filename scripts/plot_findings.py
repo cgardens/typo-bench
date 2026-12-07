@@ -33,7 +33,7 @@ def bar_rows(ax,rs,limit):
 
 r=row('deepseek/deepseek-v4.1-flash-1017');a,b=r['summary'];fig,ax=plt.subplots(figsize=(8,3.7))
 vals=[a['mean_output_tokens'],b['mean_output_tokens']]
-ax.barh(['Clean prompt','One typo edit per eligible word'],vals,color=['#aab7c7',COLORS['DeepSeek']],height=.55)
+ax.barh(['Clean prompt','One typo per eligible word'],vals,color=['#aab7c7',COLORS['DeepSeek']],height=.55)
 for i,v in enumerate(vals):ax.text(v+12,i,f'{v:.0f} tokens',va='center')
 ax.invert_yaxis();ax.set_xlim(0,900);ax.set_xlabel('Mean reported output tokens, including reasoning');ax.set_title('Same correct answers. 3.6× the output tokens.',loc='left',weight='bold',pad=18)
 fig.text(.02,-.15,'DeepSeek V4.1 Flash 1017 · high reasoning · OpenRouter / Wafer\n48/48 correct in both conditions. 24 questions, two repetitions.',fontsize=10,color='#536172');save(fig,'01-token-tax.png')
@@ -45,18 +45,18 @@ for ax,rs,title,color in zip(axes,[openai,claude],['OpenAI · Codex','Anthropic 
     bar_rows(ax,rs,120);ax.set_title(title,color=color,loc='left',weight='bold');ax.set_xlabel('Extra output tokens versus matched clean prompts')
 fig.suptitle('The typo tax varies across families and generations',weight='bold',fontsize=17,y=.98)
 fig.subplots_adjust(left=.16,right=.97,bottom=.23,top=.84,wspace=.70)
-fig.text(.015,.02,'One edit in every eligible word · identical saved questions · medium reasoning unless labeled\nLuna 6 uses high effort here. Its anomalous medium run (+399%) appears in the full reference chart.\nProduct tiers are not parameter-size measurements; different harnesses and settings are not equal compute budgets.',fontsize=10,color='#536172');save(fig,'02-families.png')
+fig.text(.015,.02,'One typo in every eligible word · identical saved questions · medium reasoning unless labeled\nLuna 6 uses high effort here. Its anomalous medium run (+399%) appears in the full reference chart.\nProduct tiers are not parameter-size measurements; different harnesses and settings are not equal compute budgets.',fontsize=10,color='#536172');save(fig,'02-families.png')
 
 fig,ax=plt.subplots(figsize=(10,5.3))
 for r in RUNS:
     if r['panel']!='three-edits' or r['harness']!='OpenRouter API':continue
     ss=r['summary'];ax.plot([s['rate']*100 for s in ss],[s['paired_all_reported_output_token_ratio'] for s in ss],marker='o',lw=2.4,color=COLORS[r['company']],label=name(r))
-ax.set_yscale('log',base=2);ax.set_yticks([1,2,4,8,16,32,64],[f'{n}×' for n in [1,2,4,8,16,32,64]]);ax.set_xticks([0,40,80,100]);ax.set_xlabel('Eligible words given THREE typo edits (%)');ax.set_ylabel('Reported output tokens / matched clean');ax.grid(alpha=.18);ax.legend(frameon=False,loc='upper left',fontsize=10);ax.set_title('Heavy corruption can turn the tax into a multiplier',loc='left',weight='bold',pad=15)
+ax.set_yscale('log',base=2);ax.set_yticks([1,2,4,8,16,32,64],[f'{n}×' for n in [1,2,4,8,16,32,64]]);ax.set_xticks([0,40,80,100]);ax.set_xlabel('Words with three typos (% of eligible words)');ax.set_ylabel('Reported output tokens / matched clean');ax.grid(alpha=.18);ax.legend(frameon=False,loc='upper left',fontsize=10);ax.set_title('Heavy corruption can turn the tax into a multiplier',loc='left',weight='bold',pad=15)
 fig.text(.02,-.07,'Direct API runs · high reasoning · 24 requests per point · 16,384-token cap\nIncludes known usage from capped responses. Unreported timeout usage is excluded.',fontsize=10,color='#536172');save(fig,'03-severity.png')
 
 rs=openai+claude+[r for r in RUNS if r['panel']=='one-edit' and r['harness']=='OpenRouter API']+[row('gpt-6-luna',effort='medium')]
-fig,ax=plt.subplots(figsize=(12,10));bar_rows(ax,rs,450);ax.set_xlabel('Extra output tokens versus matched clean prompts');ax.set_title('Every model in the one-edit comparison',loc='left',weight='bold',pad=20)
+fig,ax=plt.subplots(figsize=(12,10));bar_rows(ax,rs,450);ax.set_xlabel('Extra output tokens versus matched clean prompts');ax.set_title('Every model: one typo per eligible word',loc='left',weight='bold',pad=20)
 from matplotlib.patches import Patch
 ax.legend(handles=[Patch(color=c,label=l) for l,c in COLORS.items()],frameon=False,ncol=2,loc='upper right',fontsize=9)
-fig.text(.01,.01,'* Luna 6 medium: anomalous clean responses; retain for transparency, exclude from headline efficiency comparisons.\nOne edit in every eligible word. Successful matched responses; API high versus CLI medium/default as labeled.\nThe source CSV includes the separate severe-corruption and reasoning-effort experiments.',fontsize=9,color='#536172');fig.subplots_adjust(left=.30,bottom=.12);save(fig,'04-all-models.png')
+fig.text(.01,.01,'* Luna 6 medium: anomalous clean responses; retain for transparency, exclude from headline efficiency comparisons.\nOne typo in every eligible word. Successful matched responses; API high versus CLI medium/default as labeled.\nThe source CSV includes the separate severe-corruption and reasoning-effort experiments.',fontsize=9,color='#536172');fig.subplots_adjust(left=.30,bottom=.12);save(fig,'04-all-models.png')
 print('Wrote four figures to',OUT)

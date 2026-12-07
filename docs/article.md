@@ -2,7 +2,9 @@
 
 I type quickly. Sometimes badly. LLMs usually understand what I meant anyway.
 
-But being understood isn't the same as being understood efficiently. If a model has to work harder to make sense of a damaged prompt, does that show up in its token usage?
+Hand a person a paragraph full of typos and I'd expect them to slow down, reread, and eventually start guessing. I didn't run a human study, but that intuition prompted a question: when an LLM still gets the answer right, is it also paying a price to decipher the text?
+
+For a model, one place to look for that price is token usage.
 
 I built a small benchmark to find out. The interesting result wasn't simply that typos could produce wrong answers. It was how much extra work some models did while continuing to get the answers right.
 
@@ -16,15 +18,23 @@ Here's an actual excerpt:
 >
 > **With typos:** Sart wcth 15. Perforb thee seps ni rorder…
 
-The first comparison puts one character-level edit in every eligible word. A separate stress test puts three edits in selected words, increasing the affected share from 0% to 40%, 80%, and 100%. Numbers and the final answer instruction stay intact.
+Try reading the second line before looking back at the first. You may be able to reconstruct it, but that isn't the same as reading it fluently.
 
-These are deliberate stress tests, not estimates of how often people mistype. “40%” in the severe test means three edits in roughly four out of every ten eligible words—not a few stray keystrokes.
+The first comparison puts one typo in every eligible word. A typo here means a missing, extra, replaced, or swapped letter. A separate stress test puts three typos in selected words, increasing the affected share from 0% to 40%, 80%, and 100%. Numbers and the final answer instruction stay intact.
+
+Here's that same opening at the harshest setting:
+
+> **Three typos per word:** tSrt wisth 15. Pefgozm thqee kstep itn rwdef…
+
+My intuition is that many readers would move from slow reading to puzzle-solving here. Further along, this prompt turns “Add 4. Add 7.” into “NA 4. kA 7.” Context might suggest the intended instructions, but seeing the clean version makes that reconstruction much easier.
+
+These are deliberate stress tests, not estimates of how often people mistype. “40%” in the severe test means three typos in roughly four out of every ten eligible words—not a few stray keystrokes.
 
 The main measurement is reported output tokens, including reasoning tokens, relative to each model's clean baseline. That's a measure of token efficiency, not a stopwatch for comprehension or a universal dollar-cost conversion. For correctness, I care whether the model reaches the right answer; extra explanation or bold formatting isn't the story.
 
 ## A correct answer can hide a token tax
 
-DeepSeek V4.1 Flash is a particularly clear example. In the one-edit comparison, it answered **48 out of 48 requests correctly with clean prompts and 48 out of 48 with typos**.
+DeepSeek V4.1 Flash is a particularly clear example. In the one-typo-per-word comparison, it answered **48 out of 48 requests correctly with clean prompts and 48 out of 48 with typos**.
 
 But its average output grew from about **207 tokens to 753: 3.6 times as many**.
 
@@ -48,7 +58,7 @@ There wasn't a clean U.S.-versus-China pattern. The Chinese selection contained 
 
 ## At the extreme, spending more can stop buying an answer
 
-With three edits in every eligible word, some models kept generating reasoning until they reached the output cap, without producing a final answer.
+With three typos in every eligible word, some models kept generating reasoning until they reached the output cap, without producing a final answer.
 
 That matters for accounting. Counting only requests that returned answers makes the experiment look more efficient than it was.
 
@@ -64,12 +74,12 @@ This doesn't establish whether an automatic spelling-correction step would pay f
 
 But when evaluating a model for messy user input, I'd measure **tokens and failures alongside whether it understood the request**. A reassuring accuracy score can hide a substantial efficiency penalty.
 
-Here's the complete one-edit comparison, including the anomalous Luna configuration for transparency:
+Here's the complete one-typo-per-word comparison, including the anomalous Luna configuration for transparency:
 
-![All model configurations with one-edit results, colored by company.](figures/04-all-models.png)
+![All model configurations with one-typo-per-word results, colored by company.](figures/04-all-models.png)
 
 The [open-source harness](../README.md) includes the fixed cases and exact prompt plans, subscription and API connection examples, and the [aggregate findings](../findings/results.csv). You can add a model without regenerating the test inputs.
 
 ---
 
-**Methods and context.** These are small synthetic experiments: 24 distinct questions, repeated twice in the one-edit comparison and once per condition in the severe comparison. OpenAI and Claude ran through coding-agent CLIs; the other four models used direct APIs with high reasoning. System prompts, tokenizers, and effort labels differ. Luna 6's high-effort follow-up is labeled separately from its anomalous medium run. Ratios use matched prompts with reported usage; timeout usage may be missing. The severe API runs had a 16,384-token cap. Typo robustness already has a research literature, including [work on adversarial typographical errors](https://aclanthology.org/2024.emnlp-main.584/). This experiment is a practical, reproducible look at the token-efficiency side.
+**Methods and context.** These are small synthetic experiments: 24 distinct questions, repeated twice in the one-typo-per-word comparison and once per condition in the severe comparison. OpenAI and Claude ran through coding-agent CLIs; the other four models used direct APIs with high reasoning. System prompts, tokenizers, and effort labels differ. Luna 6's high-effort follow-up is labeled separately from its anomalous medium run. Ratios use matched prompts with reported usage; timeout usage may be missing. The severe API runs had a 16,384-token cap. Typo robustness already has a research literature, including [work on adversarial typographical errors](https://aclanthology.org/2024.emnlp-main.584/). This experiment is a practical, reproducible look at the token-efficiency side.
