@@ -1,5 +1,5 @@
 {
-  "scope": "Historical aggregate observations; not new inference. Accuracy fields retain their original scorer; article focuses on tokens.",
+  "scope": "Historical aggregate observations; no new inference. strict_correct and strict_accuracy use the historical terminal-period scorer: case/whitespace-normalized exact match, allowing a trailing period. Markdown bold and explanations counted as wrong, so strict fields can understate correctness. strict_accuracy divides by returned responses (n); strict_task_success_rate includes errors in its denominator. final_line_* fields are separate historical formatting-recovery checks; unicode_minus_recovered_final_line counts additional recoveries. Token measurements and historical score values are unchanged. See raw/index.json for trial-level responses and lenient-scores.json for separately recomputed generous scores.",
   "runs": [
     {
       "panel": "one-edit",
@@ -14,8 +14,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 47,
-          "accuracy": 0.9791666666666666,
+          "strict_correct": 47,
+          "strict_accuracy": 0.9791666666666666,
           "mean_output_tokens": 92.54166666666667,
           "median_output_tokens": 84.0,
           "paired_output_token_delta": 0,
@@ -27,19 +27,19 @@
           "mean_latency_seconds": 5.055530303686585,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -48,8 +48,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 42,
-          "accuracy": 0.875,
+          "strict_correct": 42,
+          "strict_accuracy": 0.875,
           "mean_output_tokens": 151.95833333333334,
           "median_output_tokens": 138.5,
           "paired_output_token_delta": 59.416666666666664,
@@ -61,19 +61,19 @@
           "mean_latency_seconds": 6.223732520936513,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 7,
+              "strict_correct": 7,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             }
           }
@@ -93,8 +93,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 0,
-          "accuracy": 0,
+          "strict_correct": 0,
+          "strict_accuracy": 0,
           "mean_output_tokens": 5.333333333333333,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 0,
@@ -106,19 +106,19 @@
           "mean_latency_seconds": 3.2165224201247233,
           "families": {
             "arithmetic": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 12
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 12
             },
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 12
             },
             "ordering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 12
             }
           }
@@ -127,8 +127,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 13,
-          "accuracy": 0.2708333333333333,
+          "strict_correct": 13,
+          "strict_accuracy": 0.2708333333333333,
           "mean_output_tokens": 26.625,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 21.291666666666668,
@@ -140,19 +140,19 @@
           "mean_latency_seconds": 4.303119796833319,
           "families": {
             "registers": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 12
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 12
             },
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 12
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 12
             }
           }
@@ -172,8 +172,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 72.79166666666667,
           "median_output_tokens": 50.0,
           "paired_output_token_delta": 0,
@@ -185,19 +185,19 @@
           "mean_latency_seconds": 4.418993910625734,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -206,8 +206,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 47,
-          "accuracy": 0.9791666666666666,
+          "strict_correct": 47,
+          "strict_accuracy": 0.9791666666666666,
           "mean_output_tokens": 96.85416666666667,
           "median_output_tokens": 99.0,
           "paired_output_token_delta": 24.0625,
@@ -219,19 +219,19 @@
           "mean_latency_seconds": 4.84477719793631,
           "families": {
             "registers": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -251,8 +251,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 51.270833333333336,
           "median_output_tokens": 42.0,
           "paired_output_token_delta": 0,
@@ -264,19 +264,19 @@
           "mean_latency_seconds": 4.945906111063778,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -285,8 +285,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 64.47916666666667,
           "median_output_tokens": 58.0,
           "paired_output_token_delta": 13.208333333333334,
@@ -298,19 +298,19 @@
           "mean_latency_seconds": 5.312853412437107,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -330,8 +330,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 52.729166666666664,
           "median_output_tokens": 37.0,
           "paired_output_token_delta": 0,
@@ -343,19 +343,19 @@
           "mean_latency_seconds": 4.870098216978779,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -364,8 +364,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 67.41666666666667,
           "median_output_tokens": 44.5,
           "paired_output_token_delta": 14.6875,
@@ -377,19 +377,19 @@
           "mean_latency_seconds": 4.824497048687893,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -409,8 +409,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 25.75,
           "median_output_tokens": 22.5,
           "paired_output_token_delta": 0,
@@ -422,19 +422,19 @@
           "mean_latency_seconds": 4.5754817560615875,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -443,8 +443,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 31.166666666666668,
           "median_output_tokens": 27.5,
           "paired_output_token_delta": 5.416666666666667,
@@ -456,19 +456,19 @@
           "mean_latency_seconds": 5.08826024052117,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -488,8 +488,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 29.125,
           "median_output_tokens": 26.0,
           "paired_output_token_delta": 0,
@@ -501,19 +501,19 @@
           "mean_latency_seconds": 3.99028102949948,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -522,8 +522,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 34.395833333333336,
           "median_output_tokens": 30.0,
           "paired_output_token_delta": 5.270833333333333,
@@ -535,19 +535,19 @@
           "mean_latency_seconds": 4.037605706730574,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           }
@@ -567,8 +567,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 92.875,
           "median_output_tokens": 85.0,
           "paired_output_token_delta": 0,
@@ -580,19 +580,19 @@
           "mean_latency_seconds": 4.531064909754302,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           }
@@ -601,8 +601,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 17,
-          "accuracy": 0.7083333333333334,
+          "strict_correct": 17,
+          "strict_accuracy": 0.7083333333333334,
           "mean_output_tokens": 310.2083333333333,
           "median_output_tokens": 202.5,
           "paired_output_token_delta": 217.33333333333334,
@@ -614,19 +614,19 @@
           "mean_latency_seconds": 8.79213429683053,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -635,8 +635,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 14,
-          "accuracy": 0.5833333333333334,
+          "strict_correct": 14,
+          "strict_accuracy": 0.5833333333333334,
           "mean_output_tokens": 547.4166666666666,
           "median_output_tokens": 435.5,
           "paired_output_token_delta": 454.5416666666667,
@@ -648,19 +648,19 @@
           "mean_latency_seconds": 12.765788614626217,
           "families": {
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           }
@@ -669,8 +669,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 9,
-          "accuracy": 0.375,
+          "strict_correct": 9,
+          "strict_accuracy": 0.375,
           "mean_output_tokens": 1374.625,
           "median_output_tokens": 851.0,
           "paired_output_token_delta": 1281.75,
@@ -682,19 +682,19 @@
           "mean_latency_seconds": 27.71127589057748,
           "families": {
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "ordering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             }
           }
@@ -714,8 +714,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 2,
-          "accuracy": 0.08333333333333333,
+          "strict_correct": 2,
+          "strict_accuracy": 0.08333333333333333,
           "mean_output_tokens": 5.333333333333333,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 0,
@@ -727,19 +727,19 @@
           "mean_latency_seconds": 3.400160651001594,
           "families": {
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             }
           }
@@ -748,8 +748,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 2,
-          "accuracy": 0.08333333333333333,
+          "strict_correct": 2,
+          "strict_accuracy": 0.08333333333333333,
           "mean_output_tokens": 8.833333333333334,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 3.5,
@@ -761,19 +761,19 @@
           "mean_latency_seconds": 3.1452557567451245,
           "families": {
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "arithmetic": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "ordering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             }
           }
@@ -782,8 +782,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 3,
-          "accuracy": 0.125,
+          "strict_correct": 3,
+          "strict_accuracy": 0.125,
           "mean_output_tokens": 65.16666666666667,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 59.833333333333336,
@@ -795,19 +795,19 @@
           "mean_latency_seconds": 4.399986800293846,
           "families": {
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             }
           }
@@ -816,8 +816,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 4,
-          "accuracy": 0.16666666666666666,
+          "strict_correct": 4,
+          "strict_accuracy": 0.16666666666666666,
           "mean_output_tokens": 298,
           "median_output_tokens": 6.0,
           "paired_output_token_delta": 292.6666666666667,
@@ -829,19 +829,19 @@
           "mean_latency_seconds": 8.687534519083178,
           "families": {
             "arithmetic": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "ordering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             }
           }
@@ -861,8 +861,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 58.125,
           "median_output_tokens": 37.5,
           "paired_output_token_delta": 0,
@@ -874,19 +874,19 @@
           "mean_latency_seconds": 6.292276534742996,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -895,8 +895,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 21,
-          "accuracy": 0.875,
+          "strict_correct": 21,
+          "strict_accuracy": 0.875,
           "mean_output_tokens": 93.29166666666667,
           "median_output_tokens": 86.5,
           "paired_output_token_delta": 35.166666666666664,
@@ -908,19 +908,19 @@
           "mean_latency_seconds": 7.264571993041803,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -929,8 +929,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 19,
-          "accuracy": 0.7916666666666666,
+          "strict_correct": 19,
+          "strict_accuracy": 0.7916666666666666,
           "mean_output_tokens": 126.91666666666667,
           "median_output_tokens": 110.5,
           "paired_output_token_delta": 68.79166666666667,
@@ -942,19 +942,19 @@
           "mean_latency_seconds": 7.324068310749378,
           "families": {
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           }
@@ -963,8 +963,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 13,
-          "accuracy": 0.5416666666666666,
+          "strict_correct": 13,
+          "strict_accuracy": 0.5416666666666666,
           "mean_output_tokens": 227.29166666666666,
           "median_output_tokens": 169.5,
           "paired_output_token_delta": 169.16666666666666,
@@ -976,19 +976,19 @@
           "mean_latency_seconds": 10.092903196162903,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "ordering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             }
           }
@@ -1008,8 +1008,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 26.958333333333332,
           "median_output_tokens": 22.5,
           "paired_output_token_delta": 0,
@@ -1021,19 +1021,19 @@
           "mean_latency_seconds": 5.759695452955687,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1042,8 +1042,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 47.958333333333336,
           "median_output_tokens": 36.5,
           "paired_output_token_delta": 21,
@@ -1055,19 +1055,19 @@
           "mean_latency_seconds": 5.180936071172861,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1076,8 +1076,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 62.583333333333336,
           "median_output_tokens": 36.5,
           "paired_output_token_delta": 35.625,
@@ -1089,19 +1089,19 @@
           "mean_latency_seconds": 6.817470105876661,
           "families": {
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1110,8 +1110,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 77.58333333333333,
           "median_output_tokens": 53.0,
           "paired_output_token_delta": 50.625,
@@ -1123,19 +1123,19 @@
           "mean_latency_seconds": 6.533273484374756,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1155,8 +1155,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 28.625,
           "median_output_tokens": 26.5,
           "paired_output_token_delta": 0,
@@ -1168,19 +1168,19 @@
           "mean_latency_seconds": 3.8157090156249374,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1189,8 +1189,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 68.58333333333333,
           "median_output_tokens": 50.5,
           "paired_output_token_delta": 39.958333333333336,
@@ -1202,19 +1202,19 @@
           "mean_latency_seconds": 4.657559690915757,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1223,8 +1223,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 101,
           "median_output_tokens": 80.5,
           "paired_output_token_delta": 72.375,
@@ -1236,19 +1236,19 @@
           "mean_latency_seconds": 5.748302402915821,
           "families": {
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           }
@@ -1257,8 +1257,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 152.125,
           "median_output_tokens": 118.0,
           "paired_output_token_delta": 123.5,
@@ -1270,19 +1270,19 @@
           "mean_latency_seconds": 6.460384230872781,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           }
@@ -1302,8 +1302,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 196.14583333333334,
           "median_output_tokens": 161.0,
           "paired_output_token_delta": 0,
@@ -1315,26 +1315,26 @@
           "mean_latency_seconds": 2.645221049478399,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 192.9375,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 48,
           "final_line_success_rate": 1.0,
@@ -1347,8 +1347,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 42,
-          "accuracy": 0.875,
+          "strict_correct": 42,
+          "strict_accuracy": 0.875,
           "mean_output_tokens": 384.125,
           "median_output_tokens": 325.0,
           "paired_output_token_delta": 187.97916666666666,
@@ -1360,26 +1360,26 @@
           "mean_latency_seconds": 3.476988133543273,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 8,
+              "strict_correct": 8,
               "n": 12
             },
             "arithmetic": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 380.9375,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.875,
+          "strict_task_success_rate": 0.875,
           "format_recovered_final_line": 1,
           "final_line_correct": 43,
           "final_line_success_rate": 0.8958333333333334,
@@ -1403,8 +1403,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 438.75,
           "median_output_tokens": 340.0,
           "paired_output_token_delta": 0,
@@ -1416,26 +1416,26 @@
           "mean_latency_seconds": 4.572990807312938,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 431.9166666666667,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 48,
           "final_line_success_rate": 1.0,
@@ -1450,8 +1450,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 47,
-          "accuracy": 0.9791666666666666,
+          "strict_correct": 47,
+          "strict_accuracy": 0.9791666666666666,
           "mean_output_tokens": 833.4791666666666,
           "median_output_tokens": 713.5,
           "paired_output_token_delta": 394.7291666666667,
@@ -1463,26 +1463,26 @@
           "mean_latency_seconds": 7.242670986976009,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 826.6875,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.9791666666666666,
+          "strict_task_success_rate": 0.9791666666666666,
           "format_recovered_final_line": 0,
           "final_line_correct": 47,
           "final_line_success_rate": 0.9791666666666666,
@@ -1508,8 +1508,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 33,
-          "accuracy": 0.6875,
+          "strict_correct": 33,
+          "strict_accuracy": 0.6875,
           "mean_output_tokens": 133.75,
           "median_output_tokens": 109.0,
           "paired_output_token_delta": 0,
@@ -1521,26 +1521,26 @@
           "mean_latency_seconds": 3.5021385451485307,
           "families": {
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 8,
+              "strict_correct": 8,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 111.4375,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 15,
-          "task_success_rate": 0.6875,
+          "strict_task_success_rate": 0.6875,
           "format_recovered_final_line": 15,
           "final_line_correct": 48,
           "final_line_success_rate": 1.0,
@@ -1555,8 +1555,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 45,
-          "accuracy": 0.9375,
+          "strict_correct": 45,
+          "strict_accuracy": 0.9375,
           "mean_output_tokens": 197.54166666666666,
           "median_output_tokens": 183.0,
           "paired_output_token_delta": 63.791666666666664,
@@ -1568,26 +1568,26 @@
           "mean_latency_seconds": 4.19853641922964,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 192.5625,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 2,
-          "task_success_rate": 0.9375,
+          "strict_task_success_rate": 0.9375,
           "format_recovered_final_line": 2,
           "final_line_correct": 47,
           "final_line_success_rate": 0.9791666666666666,
@@ -1613,8 +1613,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 46,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 46,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 264.2083333333333,
           "median_output_tokens": 260.0,
           "paired_output_token_delta": 0,
@@ -1626,26 +1626,26 @@
           "mean_latency_seconds": 4.643219352455465,
           "families": {
             "arithmetic": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 258,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 2,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 46,
           "final_line_success_rate": 0.9583333333333334,
@@ -1660,8 +1660,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 46,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 46,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 330.5625,
           "median_output_tokens": 290.5,
           "paired_output_token_delta": 66.35416666666667,
@@ -1673,26 +1673,26 @@
           "mean_latency_seconds": 5.682614669189813,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 324.3541666666667,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 2,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 46,
           "final_line_success_rate": 0.9583333333333334,
@@ -1718,8 +1718,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 37,
-          "accuracy": 0.7708333333333334,
+          "strict_correct": 37,
+          "strict_accuracy": 0.7708333333333334,
           "mean_output_tokens": 100.5,
           "median_output_tokens": 88.0,
           "paired_output_token_delta": 0,
@@ -1731,26 +1731,26 @@
           "mean_latency_seconds": 2.9958522153143954,
           "families": {
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 88.0625,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 11,
-          "task_success_rate": 0.7708333333333334,
+          "strict_task_success_rate": 0.7708333333333334,
           "format_recovered_final_line": 11,
           "final_line_correct": 48,
           "final_line_success_rate": 1.0,
@@ -1765,8 +1765,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 39,
-          "accuracy": 0.8125,
+          "strict_correct": 39,
+          "strict_accuracy": 0.8125,
           "mean_output_tokens": 117.60416666666667,
           "median_output_tokens": 103.0,
           "paired_output_token_delta": 17.104166666666668,
@@ -1778,26 +1778,26 @@
           "mean_latency_seconds": 3.3296522265233457,
           "families": {
             "registers": {
-              "correct": 9,
+              "strict_correct": 9,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 104.625,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 9,
-          "task_success_rate": 0.8125,
+          "strict_task_success_rate": 0.8125,
           "format_recovered_final_line": 9,
           "final_line_correct": 48,
           "final_line_success_rate": 1.0,
@@ -1823,8 +1823,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 37,
-          "accuracy": 0.7708333333333334,
+          "strict_correct": 37,
+          "strict_accuracy": 0.7708333333333334,
           "mean_output_tokens": 53.833333333333336,
           "median_output_tokens": 3.0,
           "paired_output_token_delta": 0,
@@ -1836,26 +1836,26 @@
           "mean_latency_seconds": 2.7198436943981505,
           "families": {
             "arithmetic": {
-              "correct": 8,
+              "strict_correct": 8,
               "n": 12
             },
             "filtering": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "registers": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "ordering": {
-              "correct": 8,
+              "strict_correct": 8,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 36.604166666666664,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 38,
-          "task_success_rate": 0.7708333333333334,
+          "strict_task_success_rate": 0.7708333333333334,
           "format_recovered_final_line": 5,
           "final_line_correct": 42,
           "final_line_success_rate": 0.875,
@@ -1870,8 +1870,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 32,
-          "accuracy": 0.6666666666666666,
+          "strict_correct": 32,
+          "strict_accuracy": 0.6666666666666666,
           "mean_output_tokens": 108.79166666666667,
           "median_output_tokens": 109.0,
           "paired_output_token_delta": 54.958333333333336,
@@ -1883,26 +1883,26 @@
           "mean_latency_seconds": 3.236298716206875,
           "families": {
             "registers": {
-              "correct": 9,
+              "strict_correct": 9,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 12
             },
             "ordering": {
-              "correct": 7,
+              "strict_correct": 7,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 88.1875,
           "reasoning_usage_observations": 48,
           "zero_reasoning_responses": 26,
-          "task_success_rate": 0.6666666666666666,
+          "strict_task_success_rate": 0.6666666666666666,
           "format_recovered_final_line": 7,
           "final_line_correct": 39,
           "final_line_success_rate": 0.8125,
@@ -1928,8 +1928,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 200.625,
           "median_output_tokens": 161.5,
           "paired_output_token_delta": 0,
@@ -1941,26 +1941,26 @@
           "mean_latency_seconds": 2.543199904535868,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 197.375,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -1973,8 +1973,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 17,
-          "accuracy": 0.7083333333333334,
+          "strict_correct": 17,
+          "strict_accuracy": 0.7083333333333334,
           "mean_output_tokens": 889.5,
           "median_output_tokens": 616.0,
           "paired_output_token_delta": 688.875,
@@ -1986,26 +1986,26 @@
           "mean_latency_seconds": 5.7805095417085495,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 886.3333333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.7083333333333334,
+          "strict_task_success_rate": 0.7083333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 17,
           "final_line_success_rate": 0.7083333333333334,
@@ -2018,8 +2018,8 @@
           "rate": 0.8,
           "n": 23,
           "errors": 1,
-          "correct": 13,
-          "accuracy": 0.5652173913043478,
+          "strict_correct": 13,
+          "strict_accuracy": 0.5652173913043478,
           "mean_output_tokens": 1749.7391304347825,
           "median_output_tokens": 1489,
           "paired_output_token_delta": 1549.695652173913,
@@ -2031,26 +2031,26 @@
           "mean_latency_seconds": 9.187870306301983,
           "families": {
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 5
             },
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 1746.4782608695652,
           "reasoning_usage_observations": 23,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.5416666666666666,
+          "strict_task_success_rate": 0.5416666666666666,
           "format_recovered_final_line": 0,
           "final_line_correct": 13,
           "final_line_success_rate": 0.5416666666666666,
@@ -2063,8 +2063,8 @@
           "rate": 1.0,
           "n": 18,
           "errors": 6,
-          "correct": 7,
-          "accuracy": 0.3888888888888889,
+          "strict_correct": 7,
+          "strict_accuracy": 0.3888888888888889,
           "mean_output_tokens": 2429.6111111111113,
           "median_output_tokens": 2185.5,
           "paired_output_token_delta": 2216.1111111111113,
@@ -2076,26 +2076,26 @@
           "mean_latency_seconds": 11.94595619677663,
           "families": {
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 2
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "ordering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 4
             }
           },
           "mean_reasoning_tokens": 2426.5,
           "reasoning_usage_observations": 18,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.2916666666666667,
+          "strict_task_success_rate": 0.2916666666666667,
           "format_recovered_final_line": 0,
           "final_line_correct": 7,
           "final_line_success_rate": 0.2916666666666667,
@@ -2119,8 +2119,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 454.5,
           "median_output_tokens": 339.5,
           "paired_output_token_delta": 0,
@@ -2132,26 +2132,26 @@
           "mean_latency_seconds": 4.598380402704303,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 447.75,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -2166,8 +2166,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 20,
-          "accuracy": 0.8333333333333334,
+          "strict_correct": 20,
+          "strict_accuracy": 0.8333333333333334,
           "mean_output_tokens": 2513.25,
           "median_output_tokens": 1429.0,
           "paired_output_token_delta": 2058.75,
@@ -2179,26 +2179,26 @@
           "mean_latency_seconds": 21.57623338717167,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 2506.625,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.8333333333333334,
+          "strict_task_success_rate": 0.8333333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 20,
           "final_line_success_rate": 0.8333333333333334,
@@ -2213,8 +2213,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 9,
-          "accuracy": 0.375,
+          "strict_correct": 9,
+          "strict_accuracy": 0.375,
           "mean_output_tokens": 4667.625,
           "median_output_tokens": 4746.5,
           "paired_output_token_delta": 4213.125,
@@ -2226,26 +2226,26 @@
           "mean_latency_seconds": 37.582584550335014,
           "families": {
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 4632.166666666667,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.375,
+          "strict_task_success_rate": 0.375,
           "format_recovered_final_line": 0,
           "final_line_correct": 9,
           "final_line_success_rate": 0.375,
@@ -2260,8 +2260,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 2,
-          "accuracy": 0.08333333333333333,
+          "strict_correct": 2,
+          "strict_accuracy": 0.08333333333333333,
           "mean_output_tokens": 4103,
           "median_output_tokens": 4074.0,
           "paired_output_token_delta": 3648.5,
@@ -2273,26 +2273,26 @@
           "mean_latency_seconds": 38.41122370824936,
           "families": {
             "arithmetic": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 4064.0833333333335,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.08333333333333333,
+          "strict_task_success_rate": 0.08333333333333333,
           "format_recovered_final_line": 0,
           "final_line_correct": 2,
           "final_line_success_rate": 0.08333333333333333,
@@ -2318,8 +2318,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 16,
-          "accuracy": 0.6666666666666666,
+          "strict_correct": 16,
+          "strict_accuracy": 0.6666666666666666,
           "mean_output_tokens": 139.79166666666666,
           "median_output_tokens": 106.5,
           "paired_output_token_delta": 0,
@@ -2331,26 +2331,26 @@
           "mean_latency_seconds": 3.5283901180349253,
           "families": {
             "arithmetic": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 115.33333333333333,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 7,
-          "task_success_rate": 0.6666666666666666,
+          "strict_task_success_rate": 0.6666666666666666,
           "format_recovered_final_line": 8,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -2365,8 +2365,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 21,
-          "accuracy": 0.875,
+          "strict_correct": 21,
+          "strict_accuracy": 0.875,
           "mean_output_tokens": 347.0416666666667,
           "median_output_tokens": 318.0,
           "paired_output_token_delta": 207.25,
@@ -2378,26 +2378,26 @@
           "mean_latency_seconds": 5.480653774211532,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 343.875,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.875,
+          "strict_task_success_rate": 0.875,
           "format_recovered_final_line": 0,
           "final_line_correct": 21,
           "final_line_success_rate": 0.875,
@@ -2412,8 +2412,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 20,
-          "accuracy": 0.8333333333333334,
+          "strict_correct": 20,
+          "strict_accuracy": 0.8333333333333334,
           "mean_output_tokens": 525.1666666666666,
           "median_output_tokens": 463.0,
           "paired_output_token_delta": 385.375,
@@ -2425,26 +2425,26 @@
           "mean_latency_seconds": 7.366108529542544,
           "families": {
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 522,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.8333333333333334,
+          "strict_task_success_rate": 0.8333333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 20,
           "final_line_success_rate": 0.8333333333333334,
@@ -2459,8 +2459,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 15,
-          "accuracy": 0.625,
+          "strict_correct": 15,
+          "strict_accuracy": 0.625,
           "mean_output_tokens": 981.5,
           "median_output_tokens": 734.0,
           "paired_output_token_delta": 841.7083333333334,
@@ -2472,26 +2472,26 @@
           "mean_latency_seconds": 12.07630742204492,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 978.3333333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.625,
+          "strict_task_success_rate": 0.625,
           "format_recovered_final_line": 0,
           "final_line_correct": 15,
           "final_line_success_rate": 0.625,
@@ -2517,8 +2517,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 261.25,
           "median_output_tokens": 255.0,
           "paired_output_token_delta": 0,
@@ -2530,26 +2530,26 @@
           "mean_latency_seconds": 4.525975831501758,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 255.08333333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -2564,8 +2564,8 @@
           "rate": 0.4,
           "n": 23,
           "errors": 1,
-          "correct": 20,
-          "accuracy": 0.8695652173913043,
+          "strict_correct": 20,
+          "strict_accuracy": 0.8695652173913043,
           "mean_output_tokens": 559.2608695652174,
           "median_output_tokens": 447,
           "paired_output_token_delta": 295.69565217391306,
@@ -2577,26 +2577,26 @@
           "mean_latency_seconds": 8.87695091851587,
           "families": {
             "registers": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 552.9565217391304,
           "reasoning_usage_observations": 23,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.8333333333333334,
+          "strict_task_success_rate": 0.8333333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 20,
           "final_line_success_rate": 0.8333333333333334,
@@ -2611,8 +2611,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 962.4166666666666,
           "median_output_tokens": 683.5,
           "paired_output_token_delta": 701.1666666666666,
@@ -2624,26 +2624,26 @@
           "mean_latency_seconds": 14.776908222166336,
           "families": {
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 956.0833333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "format_recovered_final_line": 0,
           "final_line_correct": 22,
           "final_line_success_rate": 0.9166666666666666,
@@ -2658,8 +2658,8 @@
           "rate": 1.0,
           "n": 19,
           "errors": 5,
-          "correct": 11,
-          "accuracy": 0.5789473684210527,
+          "strict_correct": 11,
+          "strict_accuracy": 0.5789473684210527,
           "mean_output_tokens": 1720.0526315789473,
           "median_output_tokens": 771,
           "paired_output_token_delta": 1459.8947368421052,
@@ -2671,26 +2671,26 @@
           "mean_latency_seconds": 27.710211396898988,
           "families": {
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 4
             },
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "ordering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 3
             }
           },
           "mean_reasoning_tokens": 1713.5263157894738,
           "reasoning_usage_observations": 19,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.4583333333333333,
+          "strict_task_success_rate": 0.4583333333333333,
           "format_recovered_final_line": 0,
           "final_line_correct": 11,
           "final_line_success_rate": 0.4583333333333333,
@@ -2716,8 +2716,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 18,
-          "accuracy": 0.75,
+          "strict_correct": 18,
+          "strict_accuracy": 0.75,
           "mean_output_tokens": 103.625,
           "median_output_tokens": 88.0,
           "paired_output_token_delta": 0,
@@ -2729,26 +2729,26 @@
           "mean_latency_seconds": 2.9654440121666994,
           "families": {
             "arithmetic": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 91.79166666666667,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 6,
-          "task_success_rate": 0.75,
+          "strict_task_success_rate": 0.75,
           "format_recovered_final_line": 6,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -2763,8 +2763,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 19,
-          "accuracy": 0.7916666666666666,
+          "strict_correct": 19,
+          "strict_accuracy": 0.7916666666666666,
           "mean_output_tokens": 153.125,
           "median_output_tokens": 143.5,
           "paired_output_token_delta": 49.5,
@@ -2776,26 +2776,26 @@
           "mean_latency_seconds": 3.929802387167001,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 142.83333333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 4,
-          "task_success_rate": 0.7916666666666666,
+          "strict_task_success_rate": 0.7916666666666666,
           "format_recovered_final_line": 4,
           "final_line_correct": 23,
           "final_line_success_rate": 0.9583333333333334,
@@ -2810,8 +2810,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 221.66666666666666,
           "median_output_tokens": 192.5,
           "paired_output_token_delta": 118.04166666666667,
@@ -2823,26 +2823,26 @@
           "mean_latency_seconds": 4.77094862853725,
           "families": {
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 218.45833333333334,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "format_recovered_final_line": 0,
           "final_line_correct": 22,
           "final_line_success_rate": 0.9166666666666666,
@@ -2857,8 +2857,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 19,
-          "accuracy": 0.7916666666666666,
+          "strict_correct": 19,
+          "strict_accuracy": 0.7916666666666666,
           "mean_output_tokens": 297.5416666666667,
           "median_output_tokens": 250.5,
           "paired_output_token_delta": 193.91666666666666,
@@ -2870,26 +2870,26 @@
           "mean_latency_seconds": 5.430721715337616,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 294.3333333333333,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 0.7916666666666666,
+          "strict_task_success_rate": 0.7916666666666666,
           "format_recovered_final_line": 0,
           "final_line_correct": 19,
           "final_line_success_rate": 0.7916666666666666,
@@ -2915,8 +2915,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 19,
-          "accuracy": 0.7916666666666666,
+          "strict_correct": 19,
+          "strict_accuracy": 0.7916666666666666,
           "mean_output_tokens": 49.916666666666664,
           "median_output_tokens": 3.0,
           "paired_output_token_delta": 0,
@@ -2928,26 +2928,26 @@
           "mean_latency_seconds": 2.617637267291381,
           "families": {
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 40.208333333333336,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 18,
-          "task_success_rate": 0.7916666666666666,
+          "strict_task_success_rate": 0.7916666666666666,
           "format_recovered_final_line": 1,
           "final_line_correct": 20,
           "final_line_success_rate": 0.8333333333333334,
@@ -2962,8 +2962,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 20,
-          "accuracy": 0.8333333333333334,
+          "strict_correct": 20,
+          "strict_accuracy": 0.8333333333333334,
           "mean_output_tokens": 184.83333333333334,
           "median_output_tokens": 205.0,
           "paired_output_token_delta": 134.91666666666666,
@@ -2975,26 +2975,26 @@
           "mean_latency_seconds": 3.8916911197908726,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 181.66666666666666,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 5,
-          "task_success_rate": 0.8333333333333334,
+          "strict_task_success_rate": 0.8333333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 20,
           "final_line_success_rate": 0.8333333333333334,
@@ -3009,8 +3009,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 247.54166666666666,
           "median_output_tokens": 250.5,
           "paired_output_token_delta": 197.625,
@@ -3022,26 +3022,26 @@
           "mean_latency_seconds": 4.440521980959602,
           "families": {
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 244.375,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 1,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "format_recovered_final_line": 0,
           "final_line_correct": 23,
           "final_line_success_rate": 0.9583333333333334,
@@ -3056,8 +3056,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 423.2083333333333,
           "median_output_tokens": 266.5,
           "paired_output_token_delta": 373.2916666666667,
@@ -3069,26 +3069,26 @@
           "mean_latency_seconds": 6.397495052086015,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 420.0416666666667,
           "reasoning_usage_observations": 24,
           "zero_reasoning_responses": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "final_line_success_rate": 1.0,
@@ -3114,8 +3114,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 206.72916666666666,
           "median_output_tokens": 172.0,
           "paired_output_token_delta": 0,
@@ -3127,19 +3127,19 @@
           "mean_latency_seconds": 1.712145894975644,
           "families": {
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3151,7 +3151,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 48,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "final_line_success_rate": 1.0,
           "mean_reasoning_tokens": 204.5625,
           "reasoning_usage_observations": 48,
@@ -3161,8 +3161,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 752.6666666666666,
           "median_output_tokens": 590.0,
           "paired_output_token_delta": 545.9375,
@@ -3174,19 +3174,19 @@
           "mean_latency_seconds": 5.683010147498256,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3198,7 +3198,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 48,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "final_line_success_rate": 1.0,
           "mean_reasoning_tokens": 750.5,
           "reasoning_usage_observations": 48,
@@ -3219,8 +3219,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 47,
-          "accuracy": 0.9791666666666666,
+          "strict_correct": 47,
+          "strict_accuracy": 0.9791666666666666,
           "mean_output_tokens": 237.33333333333334,
           "median_output_tokens": 208.5,
           "paired_output_token_delta": 0,
@@ -3232,19 +3232,19 @@
           "mean_latency_seconds": 1.4311810963123814,
           "families": {
             "arithmetic": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3256,7 +3256,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 47,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9791666666666666,
+          "strict_task_success_rate": 0.9791666666666666,
           "final_line_success_rate": 0.9791666666666666,
           "mean_reasoning_tokens": 233.08333333333334,
           "reasoning_usage_observations": 48,
@@ -3266,8 +3266,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 28,
-          "accuracy": 0.5833333333333334,
+          "strict_correct": 28,
+          "strict_accuracy": 0.5833333333333334,
           "mean_output_tokens": 274.9375,
           "median_output_tokens": 255.0,
           "paired_output_token_delta": 37.604166666666664,
@@ -3279,19 +3279,19 @@
           "mean_latency_seconds": 1.4831704982928688,
           "families": {
             "registers": {
-              "correct": 8,
+              "strict_correct": 8,
               "n": 12
             },
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 12
             },
             "arithmetic": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "ordering": {
-              "correct": 7,
+              "strict_correct": 7,
               "n": 12
             }
           },
@@ -3303,7 +3303,7 @@
           "format_recovered_final_line": 4,
           "final_line_correct": 32,
           "unicode_minus_recovered_final_line": 1,
-          "task_success_rate": 0.5833333333333334,
+          "strict_task_success_rate": 0.5833333333333334,
           "final_line_success_rate": 0.6666666666666666,
           "mean_reasoning_tokens": 270.4375,
           "reasoning_usage_observations": 48,
@@ -3324,8 +3324,8 @@
           "rate": 0.0,
           "n": 47,
           "errors": 1,
-          "correct": 47,
-          "accuracy": 1,
+          "strict_correct": 47,
+          "strict_accuracy": 1,
           "mean_output_tokens": 184.4255319148936,
           "median_output_tokens": 202,
           "paired_output_token_delta": 0,
@@ -3337,19 +3337,19 @@
           "mean_latency_seconds": 6.0545784379764305,
           "families": {
             "arithmetic": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3361,7 +3361,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 47,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9791666666666666,
+          "strict_task_success_rate": 0.9791666666666666,
           "final_line_success_rate": 0.9791666666666666,
           "mean_reasoning_tokens": 168.25531914893617,
           "reasoning_usage_observations": 47,
@@ -3371,8 +3371,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 48,
-          "accuracy": 1,
+          "strict_correct": 48,
+          "strict_accuracy": 1,
           "mean_output_tokens": 263.5833333333333,
           "median_output_tokens": 248.0,
           "paired_output_token_delta": 81.38297872340425,
@@ -3384,19 +3384,19 @@
           "mean_latency_seconds": 8.067108093811234,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3408,7 +3408,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 48,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "final_line_success_rate": 1.0,
           "mean_reasoning_tokens": 247.41666666666666,
           "reasoning_usage_observations": 48,
@@ -3429,8 +3429,8 @@
           "rate": 0.0,
           "n": 45,
           "errors": 3,
-          "correct": 45,
-          "accuracy": 1,
+          "strict_correct": 45,
+          "strict_accuracy": 1,
           "mean_output_tokens": 131.0222222222222,
           "median_output_tokens": 115,
           "paired_output_token_delta": 0,
@@ -3442,19 +3442,19 @@
           "mean_latency_seconds": 2.1756294482219447,
           "families": {
             "arithmetic": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             },
             "filtering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             },
             "registers": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
@@ -3466,7 +3466,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 45,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9375,
+          "strict_task_success_rate": 0.9375,
           "final_line_success_rate": 0.9375,
           "mean_reasoning_tokens": 128.73333333333332,
           "reasoning_usage_observations": 45,
@@ -3476,8 +3476,8 @@
           "rate": 1.0,
           "n": 46,
           "errors": 2,
-          "correct": 46,
-          "accuracy": 1,
+          "strict_correct": 46,
+          "strict_accuracy": 1,
           "mean_output_tokens": 146.7173913043478,
           "median_output_tokens": 135.0,
           "paired_output_token_delta": 17.88372093023256,
@@ -3489,19 +3489,19 @@
           "mean_latency_seconds": 2.3314469582375907,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 11
             }
           },
@@ -3513,7 +3513,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 46,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "final_line_success_rate": 0.9583333333333334,
           "mean_reasoning_tokens": 144.41304347826087,
           "reasoning_usage_observations": 46,
@@ -3534,8 +3534,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 214.54166666666666,
           "median_output_tokens": 170.0,
           "paired_output_token_delta": 0,
@@ -3547,19 +3547,19 @@
           "mean_latency_seconds": 1.8098192118328977,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
@@ -3571,7 +3571,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "final_line_success_rate": 1.0,
           "mean_reasoning_tokens": 212.375,
           "reasoning_usage_observations": 24,
@@ -3581,8 +3581,8 @@
           "rate": 0.4,
           "n": 23,
           "errors": 1,
-          "correct": 22,
-          "accuracy": 0.9565217391304348,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9565217391304348,
           "mean_output_tokens": 2432.0434782608695,
           "median_output_tokens": 1573,
           "paired_output_token_delta": 2215.391304347826,
@@ -3594,19 +3594,19 @@
           "mean_latency_seconds": 16.478277146913687,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 5
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
@@ -3618,7 +3618,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 22,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "final_line_success_rate": 0.9166666666666666,
           "mean_reasoning_tokens": 2429.913043478261,
           "reasoning_usage_observations": 23,
@@ -3628,8 +3628,8 @@
           "rate": 0.8,
           "n": 19,
           "errors": 5,
-          "correct": 16,
-          "accuracy": 0.8421052631578947,
+          "strict_correct": 16,
+          "strict_accuracy": 0.8421052631578947,
           "mean_output_tokens": 5023.684210526316,
           "median_output_tokens": 3321,
           "paired_output_token_delta": 4797.526315789473,
@@ -3641,19 +3641,19 @@
           "mean_latency_seconds": 32.71876595600196,
           "families": {
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             },
             "registers": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 4
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             }
           },
@@ -3665,7 +3665,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 16,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.6666666666666666,
+          "strict_task_success_rate": 0.6666666666666666,
           "final_line_success_rate": 0.6666666666666666,
           "mean_reasoning_tokens": 5021.526315789473,
           "reasoning_usage_observations": 19,
@@ -3675,8 +3675,8 @@
           "rate": 1.0,
           "n": 9,
           "errors": 15,
-          "correct": 7,
-          "accuracy": 0.7777777777777778,
+          "strict_correct": 7,
+          "strict_accuracy": 0.7777777777777778,
           "mean_output_tokens": 6494.333333333333,
           "median_output_tokens": 5285,
           "paired_output_token_delta": 6270.222222222223,
@@ -3688,19 +3688,19 @@
           "mean_latency_seconds": 46.644843583338016,
           "families": {
             "arithmetic": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 3
             },
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 3
             },
             "registers": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 1
             },
             "ordering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 2
             }
           },
@@ -3712,7 +3712,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 7,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.2916666666666667,
+          "strict_task_success_rate": 0.2916666666666667,
           "final_line_success_rate": 0.2916666666666667,
           "mean_reasoning_tokens": 6492.333333333333,
           "reasoning_usage_observations": 9,
@@ -3733,8 +3733,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 231.125,
           "median_output_tokens": 218.0,
           "paired_output_token_delta": 0,
@@ -3746,19 +3746,19 @@
           "mean_latency_seconds": 1.3633727431285176,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
@@ -3770,7 +3770,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 23,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "final_line_success_rate": 0.9583333333333334,
           "mean_reasoning_tokens": 226.875,
           "reasoning_usage_observations": 24,
@@ -3780,8 +3780,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 16,
-          "accuracy": 0.6666666666666666,
+          "strict_correct": 16,
+          "strict_accuracy": 0.6666666666666666,
           "mean_output_tokens": 1332.5416666666667,
           "median_output_tokens": 279.5,
           "paired_output_token_delta": 1101.4166666666667,
@@ -3793,19 +3793,19 @@
           "mean_latency_seconds": 5.715278338587571,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
@@ -3817,7 +3817,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 16,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.6666666666666666,
+          "strict_task_success_rate": 0.6666666666666666,
           "final_line_success_rate": 0.6666666666666666,
           "mean_reasoning_tokens": 1328.4166666666667,
           "reasoning_usage_observations": 24,
@@ -3827,8 +3827,8 @@
           "rate": 0.8,
           "n": 23,
           "errors": 1,
-          "correct": 7,
-          "accuracy": 0.30434782608695654,
+          "strict_correct": 7,
+          "strict_accuracy": 0.30434782608695654,
           "mean_output_tokens": 3634.1739130434785,
           "median_output_tokens": 786,
           "paired_output_token_delta": 3402.391304347826,
@@ -3840,19 +3840,19 @@
           "mean_latency_seconds": 14.15308505622164,
           "families": {
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             },
             "registers": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "ordering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 5
             },
             "arithmetic": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 6
             }
           },
@@ -3864,7 +3864,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 7,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.2916666666666667,
+          "strict_task_success_rate": 0.2916666666666667,
           "final_line_success_rate": 0.2916666666666667,
           "mean_reasoning_tokens": 3629.1304347826085,
           "reasoning_usage_observations": 23,
@@ -3874,8 +3874,8 @@
           "rate": 1.0,
           "n": 14,
           "errors": 10,
-          "correct": 4,
-          "accuracy": 0.2857142857142857,
+          "strict_correct": 4,
+          "strict_accuracy": 0.2857142857142857,
           "mean_output_tokens": 2688.5714285714284,
           "median_output_tokens": 297.5,
           "paired_output_token_delta": 2472.1428571428573,
@@ -3887,19 +3887,19 @@
           "mean_latency_seconds": 10.670158139858229,
           "families": {
             "arithmetic": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 2
             },
             "filtering": {
-              "correct": 1,
+              "strict_correct": 1,
               "n": 4
             },
             "ordering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 2
             }
           },
@@ -3911,7 +3911,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 4,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.16666666666666666,
+          "strict_task_success_rate": 0.16666666666666666,
           "final_line_success_rate": 0.16666666666666666,
           "mean_reasoning_tokens": 2683.714285714286,
           "reasoning_usage_observations": 14,
@@ -3932,8 +3932,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 194.70833333333334,
           "median_output_tokens": 171.0,
           "paired_output_token_delta": 0,
@@ -3945,19 +3945,19 @@
           "mean_latency_seconds": 5.767283892419073,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
@@ -3969,7 +3969,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 24,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "final_line_success_rate": 1.0,
           "mean_reasoning_tokens": 178.54166666666666,
           "reasoning_usage_observations": 24,
@@ -3979,8 +3979,8 @@
           "rate": 0.4,
           "n": 23,
           "errors": 1,
-          "correct": 22,
-          "accuracy": 0.9565217391304348,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9565217391304348,
           "mean_output_tokens": 351.30434782608694,
           "median_output_tokens": 319,
           "paired_output_token_delta": 152.30434782608697,
@@ -3992,19 +3992,19 @@
           "mean_latency_seconds": 10.852975980124345,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 5
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
@@ -4016,7 +4016,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 22,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "final_line_success_rate": 0.9166666666666666,
           "mean_reasoning_tokens": 335.1304347826087,
           "reasoning_usage_observations": 23,
@@ -4026,8 +4026,8 @@
           "rate": 0.8,
           "n": 23,
           "errors": 1,
-          "correct": 19,
-          "accuracy": 0.8260869565217391,
+          "strict_correct": 19,
+          "strict_accuracy": 0.8260869565217391,
           "mean_output_tokens": 757.9130434782609,
           "median_output_tokens": 473,
           "paired_output_token_delta": 557.3913043478261,
@@ -4039,19 +4039,19 @@
           "mean_latency_seconds": 22.471825945738996,
           "families": {
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             }
           },
@@ -4063,7 +4063,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 19,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.7916666666666666,
+          "strict_task_success_rate": 0.7916666666666666,
           "final_line_success_rate": 0.7916666666666666,
           "mean_reasoning_tokens": 741.7391304347826,
           "reasoning_usage_observations": 23,
@@ -4073,8 +4073,8 @@
           "rate": 1.0,
           "n": 21,
           "errors": 3,
-          "correct": 16,
-          "accuracy": 0.7619047619047619,
+          "strict_correct": 16,
+          "strict_accuracy": 0.7619047619047619,
           "mean_output_tokens": 1082.8095238095239,
           "median_output_tokens": 910,
           "paired_output_token_delta": 880.1904761904761,
@@ -4086,19 +4086,19 @@
           "mean_latency_seconds": 32.19445005371762,
           "families": {
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "registers": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             },
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 5
             }
           },
@@ -4110,7 +4110,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 16,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.6666666666666666,
+          "strict_task_success_rate": 0.6666666666666666,
           "final_line_success_rate": 0.6666666666666666,
           "mean_reasoning_tokens": 1066.6666666666667,
           "reasoning_usage_observations": 21,
@@ -4131,8 +4131,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 132.83333333333334,
           "median_output_tokens": 107.5,
           "paired_output_token_delta": 0,
@@ -4144,19 +4144,19 @@
           "mean_latency_seconds": 2.149913112836657,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
@@ -4168,7 +4168,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 22,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "final_line_success_rate": 0.9166666666666666,
           "mean_reasoning_tokens": 130.54166666666666,
           "reasoning_usage_observations": 24,
@@ -4178,8 +4178,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 21,
-          "accuracy": 0.875,
+          "strict_correct": 21,
+          "strict_accuracy": 0.875,
           "mean_output_tokens": 174.54166666666666,
           "median_output_tokens": 176.0,
           "paired_output_token_delta": 41.708333333333336,
@@ -4191,19 +4191,19 @@
           "mean_latency_seconds": 2.5550050590427418,
           "families": {
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
@@ -4215,7 +4215,7 @@
           "format_recovered_final_line": 0,
           "final_line_correct": 21,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.875,
+          "strict_task_success_rate": 0.875,
           "final_line_success_rate": 0.875,
           "mean_reasoning_tokens": 172.20833333333334,
           "reasoning_usage_observations": 24,
@@ -4225,8 +4225,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 18,
-          "accuracy": 0.75,
+          "strict_correct": 18,
+          "strict_accuracy": 0.75,
           "mean_output_tokens": 402.8333333333333,
           "median_output_tokens": 311.5,
           "paired_output_token_delta": 270,
@@ -4238,19 +4238,19 @@
           "mean_latency_seconds": 4.187964227329455,
           "families": {
             "filtering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
@@ -4262,7 +4262,7 @@
           "format_recovered_final_line": 1,
           "final_line_correct": 19,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.75,
+          "strict_task_success_rate": 0.75,
           "final_line_success_rate": 0.7916666666666666,
           "mean_reasoning_tokens": 400.5416666666667,
           "reasoning_usage_observations": 24,
@@ -4272,8 +4272,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 10,
-          "accuracy": 0.4166666666666667,
+          "strict_correct": 10,
+          "strict_accuracy": 0.4166666666666667,
           "mean_output_tokens": 1401.7916666666667,
           "median_output_tokens": 384.5,
           "paired_output_token_delta": 1268.9583333333333,
@@ -4285,19 +4285,19 @@
           "mean_latency_seconds": 12.415259067626417,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 2,
+              "strict_correct": 2,
               "n": 6
             }
           },
@@ -4309,7 +4309,7 @@
           "format_recovered_final_line": 2,
           "final_line_correct": 12,
           "unicode_minus_recovered_final_line": 0,
-          "task_success_rate": 0.4166666666666667,
+          "strict_task_success_rate": 0.4166666666666667,
           "final_line_success_rate": 0.5,
           "mean_reasoning_tokens": 1399.0416666666667,
           "reasoning_usage_observations": 24,
@@ -4330,8 +4330,8 @@
           "rate": 0.0,
           "n": 48,
           "errors": 0,
-          "correct": 44,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 44,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 96.54166666666667,
           "median_output_tokens": 89.0,
           "paired_output_token_delta": 0,
@@ -4343,29 +4343,29 @@
           "mean_latency_seconds": 6.441637684854261,
           "families": {
             "arithmetic": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "filtering": {
-              "correct": 10,
+              "strict_correct": 10,
               "n": 12
             },
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 89.4375,
           "zero_reasoning_token_responses": 2,
           "reasoning_usage_observations": 48,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": 0,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": 0,
+          "paired_strict_accuracy_delta_95pct_ci": [
             0.0,
             0.0
           ]
@@ -4374,8 +4374,8 @@
           "rate": 1.0,
           "n": 48,
           "errors": 0,
-          "correct": 47,
-          "accuracy": 0.9791666666666666,
+          "strict_correct": 47,
+          "strict_accuracy": 0.9791666666666666,
           "mean_output_tokens": 167.875,
           "median_output_tokens": 159.0,
           "paired_output_token_delta": 71.33333333333333,
@@ -4387,29 +4387,29 @@
           "mean_latency_seconds": 6.178420330648199,
           "families": {
             "registers": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "filtering": {
-              "correct": 11,
+              "strict_correct": 11,
               "n": 12
             },
             "arithmetic": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             },
             "ordering": {
-              "correct": 12,
+              "strict_correct": 12,
               "n": 12
             }
           },
           "mean_reasoning_tokens": 160.70833333333334,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 48,
-          "task_success_rate": 0.9791666666666666,
+          "strict_task_success_rate": 0.9791666666666666,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": 0.0625,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": 0.0625,
+          "paired_strict_accuracy_delta_95pct_ci": [
             0.0,
             0.125
           ]
@@ -4429,8 +4429,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 55.083333333333336,
           "median_output_tokens": 38.0,
           "paired_output_token_delta": 0,
@@ -4442,29 +4442,29 @@
           "mean_latency_seconds": 5.495297359371762,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 47.916666666666664,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": 0,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": 0,
+          "paired_strict_accuracy_delta_95pct_ci": [
             0.0,
             0.0
           ]
@@ -4473,8 +4473,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 124.20833333333333,
           "median_output_tokens": 84.5,
           "paired_output_token_delta": 69.125,
@@ -4486,29 +4486,29 @@
           "mean_latency_seconds": 5.500803567625553,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 117.04166666666667,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.08333333333333333,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.08333333333333333,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.20833333333333334,
             0.0
           ]
@@ -4517,8 +4517,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 19,
-          "accuracy": 0.7916666666666666,
+          "strict_correct": 19,
+          "strict_accuracy": 0.7916666666666666,
           "mean_output_tokens": 167.95833333333334,
           "median_output_tokens": 160.5,
           "paired_output_token_delta": 112.875,
@@ -4530,29 +4530,29 @@
           "mean_latency_seconds": 6.697669112919054,
           "families": {
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 160.79166666666666,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.7916666666666666,
+          "strict_task_success_rate": 0.7916666666666666,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.20833333333333334,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.20833333333333334,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.375,
             -0.041666666666666664
           ]
@@ -4561,8 +4561,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 14,
-          "accuracy": 0.5833333333333334,
+          "strict_correct": 14,
+          "strict_accuracy": 0.5833333333333334,
           "mean_output_tokens": 258.125,
           "median_output_tokens": 210.5,
           "paired_output_token_delta": 203.04166666666666,
@@ -4574,29 +4574,29 @@
           "mean_latency_seconds": 10.146805482539397,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "ordering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 250.95833333333334,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.5833333333333334,
+          "strict_task_success_rate": 0.5833333333333334,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.4166666666666667,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.4166666666666667,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.625,
             -0.25
           ]
@@ -4616,8 +4616,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 101.04166666666667,
           "median_output_tokens": 95.5,
           "paired_output_token_delta": 0,
@@ -4629,29 +4629,29 @@
           "mean_latency_seconds": 4.973496576250909,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 93.875,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": 0,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": 0,
+          "paired_strict_accuracy_delta_95pct_ci": [
             0.0,
             0.0
           ]
@@ -4660,8 +4660,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 14,
-          "accuracy": 0.5833333333333334,
+          "strict_correct": 14,
+          "strict_accuracy": 0.5833333333333334,
           "mean_output_tokens": 504.9166666666667,
           "median_output_tokens": 254.0,
           "paired_output_token_delta": 403.875,
@@ -4673,29 +4673,29 @@
           "mean_latency_seconds": 12.127638664835104,
           "families": {
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "filtering": {
-              "correct": 0,
+              "strict_correct": 0,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 490.9166666666667,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.5833333333333334,
+          "strict_task_success_rate": 0.5833333333333334,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.4166666666666667,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.4166666666666667,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.625,
             -0.20833333333333334
           ]
@@ -4704,8 +4704,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 15,
-          "accuracy": 0.625,
+          "strict_correct": 15,
+          "strict_accuracy": 0.625,
           "mean_output_tokens": 1105.4166666666667,
           "median_output_tokens": 603.5,
           "paired_output_token_delta": 1004.375,
@@ -4717,29 +4717,29 @@
           "mean_latency_seconds": 22.849961319500533,
           "families": {
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 1098.25,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.625,
+          "strict_task_success_rate": 0.625,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.375,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.375,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.5833333333333334,
             -0.16666666666666666
           ]
@@ -4748,8 +4748,8 @@
           "rate": 1.0,
           "n": 23,
           "errors": 1,
-          "correct": 14,
-          "accuracy": 0.6086956521739131,
+          "strict_correct": 14,
+          "strict_accuracy": 0.6086956521739131,
           "mean_output_tokens": 1910.4782608695652,
           "median_output_tokens": 1041,
           "paired_output_token_delta": 1809.304347826087,
@@ -4761,29 +4761,29 @@
           "mean_latency_seconds": 37.4098399710429,
           "families": {
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "registers": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 5
             },
             "filtering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             },
             "ordering": {
-              "correct": 3,
+              "strict_correct": 3,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 1903.3478260869565,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 23,
-          "task_success_rate": 0.5833333333333334,
+          "strict_task_success_rate": 0.5833333333333334,
           "completion_rate": 0.9583333333333334,
-          "paired_accuracy_delta": -0.391304347826087,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.391304347826087,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.6086956521739131,
             -0.21739130434782608
           ]
@@ -4803,8 +4803,8 @@
           "rate": 0.0,
           "n": 24,
           "errors": 0,
-          "correct": 24,
-          "accuracy": 1,
+          "strict_correct": 24,
+          "strict_accuracy": 1,
           "mean_output_tokens": 17.625,
           "median_output_tokens": 5.0,
           "paired_output_token_delta": 0,
@@ -4816,29 +4816,29 @@
           "mean_latency_seconds": 3.536263512121271,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 11.791666666666666,
           "zero_reasoning_token_responses": 16,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 1.0,
+          "strict_task_success_rate": 1.0,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": 0,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": 0,
+          "paired_strict_accuracy_delta_95pct_ci": [
             0.0,
             0.0
           ]
@@ -4847,8 +4847,8 @@
           "rate": 0.4,
           "n": 24,
           "errors": 0,
-          "correct": 23,
-          "accuracy": 0.9583333333333334,
+          "strict_correct": 23,
+          "strict_accuracy": 0.9583333333333334,
           "mean_output_tokens": 37.958333333333336,
           "median_output_tokens": 33.5,
           "paired_output_token_delta": 20.333333333333332,
@@ -4860,29 +4860,29 @@
           "mean_latency_seconds": 3.685281317664097,
           "families": {
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "ordering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 31.208333333333332,
           "zero_reasoning_token_responses": 5,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.9583333333333334,
+          "strict_task_success_rate": 0.9583333333333334,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.041666666666666664,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.041666666666666664,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.125,
             0.0
           ]
@@ -4891,8 +4891,8 @@
           "rate": 0.8,
           "n": 24,
           "errors": 0,
-          "correct": 22,
-          "accuracy": 0.9166666666666666,
+          "strict_correct": 22,
+          "strict_accuracy": 0.9166666666666666,
           "mean_output_tokens": 60.875,
           "median_output_tokens": 58.5,
           "paired_output_token_delta": 43.25,
@@ -4904,29 +4904,29 @@
           "mean_latency_seconds": 4.078506942794775,
           "families": {
             "filtering": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "arithmetic": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 53.708333333333336,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.9166666666666666,
+          "strict_task_success_rate": 0.9166666666666666,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.08333333333333333,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.08333333333333333,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.20833333333333334,
             0.0
           ]
@@ -4935,8 +4935,8 @@
           "rate": 1.0,
           "n": 24,
           "errors": 0,
-          "correct": 20,
-          "accuracy": 0.8333333333333334,
+          "strict_correct": 20,
+          "strict_accuracy": 0.8333333333333334,
           "mean_output_tokens": 110.79166666666667,
           "median_output_tokens": 92.0,
           "paired_output_token_delta": 93.16666666666667,
@@ -4948,29 +4948,29 @@
           "mean_latency_seconds": 5.167584083291634,
           "families": {
             "arithmetic": {
-              "correct": 6,
+              "strict_correct": 6,
               "n": 6
             },
             "registers": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             },
             "filtering": {
-              "correct": 4,
+              "strict_correct": 4,
               "n": 6
             },
             "ordering": {
-              "correct": 5,
+              "strict_correct": 5,
               "n": 6
             }
           },
           "mean_reasoning_tokens": 103.66666666666667,
           "zero_reasoning_token_responses": 0,
           "reasoning_usage_observations": 24,
-          "task_success_rate": 0.8333333333333334,
+          "strict_task_success_rate": 0.8333333333333334,
           "completion_rate": 1.0,
-          "paired_accuracy_delta": -0.16666666666666666,
-          "paired_accuracy_delta_95pct_ci": [
+          "paired_strict_accuracy_delta": -0.16666666666666666,
+          "paired_strict_accuracy_delta_95pct_ci": [
             -0.3333333333333333,
             -0.041666666666666664
           ]

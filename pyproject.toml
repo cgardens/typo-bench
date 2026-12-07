@@ -12,9 +12,14 @@ license = {text = "MIT"}
 
 [project.optional-dependencies]
 plots = ["matplotlib>=3.8,<4"]
+dev = ["ruff>=0.9,<1"]
 
 [project.scripts]
 typo-bench = "typo_bench:main"
 
 [tool.setuptools]
 py-modules = ["typo_bench", "run_records", "codex_adapter", "claude_adapter", "openrouter_adapter", "summarize"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

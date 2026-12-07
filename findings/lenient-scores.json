@@ -1,0 +1,1050 @@
+{
+  "scope": "Post-hoc generous rescoring of saved responses, not new model runs. Final numeric answer accepts prose, Markdown, Unicode minus and equivalent numeric forms. Errors remain separate. Original strict scores and all token measurements remain in results.json unchanged. This numeric heuristic is not a semantic judge.",
+  "scorer_sha256": "33d95c5d91e64d815f1a2853cebd51da84e19d25c0536d36d47b5951cf84f61a",
+  "runs": [
+    {
+      "panel": "one-edit",
+      "model": "gpt-5.6-luna",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 42
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "anomaly": true,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 0
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 13
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6-sol",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6.1-sol",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-5.6-luna",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 17
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 14
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 9
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6-luna",
+      "effort": "medium",
+      "anomaly": true,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 2
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 2
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 3
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 4
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6.1-terra",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 21
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 19
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 13
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6.2-astra",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6.2-sol",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 43
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-haiku-4-5-20251001",
+      "effort": "default",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-sonnet-4-6",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 46
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 46
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "claude-fable-5-2",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 42
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 39
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-haiku-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 17
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 13
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 18,
+          "errors": 6,
+          "lenient_correct": 7
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-haiku-4-5-20251001",
+      "effort": "default",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 20
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 9
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 2
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-sonnet-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 21
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 20
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 15
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-sonnet-4-6",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 20
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 19,
+          "errors": 5,
+          "lenient_correct": 11
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-opus-5-5",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 19
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "claude-fable-5-2",
+      "effort": "medium",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 20
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 20
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "qwen/qwen4-35b-a3b",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 33
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 47,
+          "errors": 1,
+          "lenient_correct": 47
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 48
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "z-ai/glm-5.4",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 45,
+          "errors": 3,
+          "lenient_correct": 45
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 46,
+          "errors": 2,
+          "lenient_correct": 46
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "deepseek/deepseek-v4.1-flash-1017",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 19,
+          "errors": 5,
+          "lenient_correct": 16
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 9,
+          "errors": 15,
+          "lenient_correct": 7
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "qwen/qwen4-35b-a3b",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 16
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 7
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 14,
+          "errors": 10,
+          "lenient_correct": 4
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "moonshotai/kimi-k3.1-pro",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 19
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 21,
+          "errors": 3,
+          "lenient_correct": 16
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "z-ai/glm-5.4",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 21
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 19
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 12
+        }
+      ]
+    },
+    {
+      "panel": "one-edit",
+      "model": "gpt-6-luna",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 44
+        },
+        {
+          "rate": 1.0,
+          "requests": 48,
+          "returned": 48,
+          "errors": 0,
+          "lenient_correct": 47
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6.1-terra",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 19
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 14
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-5.6-luna",
+      "effort": "high",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 14
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 15
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 23,
+          "errors": 1,
+          "lenient_correct": 14
+        }
+      ]
+    },
+    {
+      "panel": "three-edits",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "anomaly": false,
+      "summary": [
+        {
+          "rate": 0.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 24
+        },
+        {
+          "rate": 0.4,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 23
+        },
+        {
+          "rate": 0.8,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 22
+        },
+        {
+          "rate": 1.0,
+          "requests": 24,
+          "returned": 24,
+          "errors": 0,
+          "lenient_correct": 20
+        }
+      ]
+    }
+  ]
+}

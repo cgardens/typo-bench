@@ -50,9 +50,11 @@ If I'd measured only accuracy, I would have missed that change entirely.
 
 The penalty wasn't consistent across models. In this same test, the increase was about 14% for GLM, 17% for Opus, 44% for Kimi, and 96% for Haiku 5.5. Handling messy input and handling it efficiently are different capabilities.
 
+The reverse matters too: Qwen added only about 16% more tokens, but correct answers fell from 47/48 to 33/48 even with generous grading. Low overhead alone does not mean it understood the prompt.
+
 ## Some families absorb the tax better
 
-Two patterns stood out. Across the Sol generations, the extra-token penalty fell from **33% to 26% to 18%** for versions 6, 6.1, and 6.2. Their absolute token counts also fell, so this wasn't just a percentage-denominator trick.
+Two patterns stood out. In these individual runs, Sol generations 6, 6.1, and 6.2 showed a rough downward trend: **33%, 26%, and 18%** extra tokens. Their uncertainty ranges overlap, so this is suggestive rather than a settled generational ranking. Absolute token counts also fell.
 
 Within Claude 5.5, the progression was **Haiku 96%, Sonnet 48%, Opus 17%**.
 
@@ -68,9 +70,9 @@ With three typos in every eligible word, some models kept generating reasoning u
 
 That matters for accounting. Counting only requests that returned answers makes the experiment look more efficient than it was.
 
-In the direct-API stress test, including reported usage from capped responses raised DeepSeek's maximum-corruption token multiplier from about **29× to 53×**, and Qwen's from about **12× to 36×**.
+In the API stress test via OpenRouter, including reported usage from capped responses raised DeepSeek's maximum-corruption token multiplier from about **29× to 53×**, and Qwen's from about **12× to 36×**.
 
-![Token growth under severe corruption across the four direct-API models, including known usage from capped responses.](figures/03-severity.png)
+![Token growth under severe corruption across the four models accessed via OpenRouter, including known usage from capped responses.](figures/03-severity.png)
 
 Those are extreme inputs. But the engineering lesson is straightforward: failed attempts can still consume substantial tokens. Extra work sometimes preserves the answer, sometimes produces a plainly wrong result, and sometimes produces no answer at all.
 
@@ -80,7 +82,7 @@ This doesn't establish whether an automatic spelling-correction step would pay f
 
 But when evaluating a model for messy user input, I'd measure **tokens and failures alongside whether it understood the request**. A reassuring accuracy score can hide a substantial efficiency penalty.
 
-Here's the complete one-typo-per-word comparison, including the anomalous Luna configuration for transparency:
+Here's the one-typo-per-word comparison across all tested models. Luna 6 uses its high-effort run; its anomalous medium runs stay in the downloadable data, excluded from the charts:
 
 ![All model configurations with one-typo-per-word results, colored by company.](figures/04-all-models.png)
 
@@ -88,4 +90,4 @@ The [open-source harness](../README.md) includes the fixed cases and exact promp
 
 ---
 
-**Methods and context.** These are small synthetic experiments: 24 distinct questions, repeated twice in the one-typo-per-word comparison and once per condition in the severe comparison. OpenAI and Claude ran through coding-agent CLIs; the other four models used direct APIs with high reasoning. System prompts, tokenizers, and effort labels differ. Luna 6's high-effort follow-up is labeled separately from its anomalous medium run. Ratios use matched prompts with reported usage; timeout usage may be missing. The severe API runs had a 16,384-token cap. Typo robustness already has a research literature, including [work on adversarial typographical errors](https://aclanthology.org/2024.emnlp-main.584/). This experiment is a practical, reproducible look at the token-efficiency side.
+**Methods and context.** These are small synthetic experiments: 24 distinct questions, repeated twice in the one-typo-per-word comparison and once per condition in the severe comparison. OpenAI and Claude ran through coding-agent CLIs; the other four models used APIs via OpenRouter with high reasoning. System prompts, tokenizers, and effort labels differ. Luna 6 uses high effort; anomalous medium runs are flagged in the JSON/CSV. A reviewer replayed the same saved plan: Haiku 5.5 returned +83% overhead versus +96% originally, and Astra 6.2 +13% versus +21%. Both reproduced the direction; two reruns do not establish a general noise range. Ratios use matched prompts with reported usage; timeout usage may be missing. The severe API runs had a 16,384-token cap. Typo robustness already has a research literature, including [work on adversarial typographical errors](https://aclanthology.org/2024.emnlp-main.584/). This experiment is a practical, reproducible look at the token-efficiency side.

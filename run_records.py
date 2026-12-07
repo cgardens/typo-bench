@@ -5,9 +5,20 @@ import json
 from pathlib import Path
 
 
-REQUEST_FIELDS = ("id", "repeat", "requested_rate", "typo_seed", "text", "prompt",
-                  "eligible_words", "edited_words", "actual_rate", "edits",
-                  "edit_operations", "edits_per_word")
+REQUEST_FIELDS = (
+    "id",
+    "repeat",
+    "requested_rate",
+    "typo_seed",
+    "text",
+    "prompt",
+    "eligible_words",
+    "edited_words",
+    "actual_rate",
+    "edits",
+    "edit_operations",
+    "edits_per_word",
+)
 
 
 def jsonl(records):
@@ -28,6 +39,7 @@ def read_jsonl(path):
 
 def load_replay(directory):
     from typo_bench import load_dataset
+
     directory = Path(directory)
     manifest = json.loads((directory / "manifest.json").read_text())
     items = load_dataset(directory / "dataset.jsonl")
