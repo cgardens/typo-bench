@@ -211,4 +211,4 @@ python3 -m venv .venv
 
 The public package installs the runner; examples and bundled data are used from this
 checkout. No model requests occur during tests, installation, summarization, or plots.
-MIT licensed. Repository is prepared locally; no GitHub URL or publication is assumed.
+MIT licensed. Repository: [cgardens/typo-bench](https://github.com/cgardens/typo-bench) (currently private).
