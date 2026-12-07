@@ -22,11 +22,17 @@ Try reading the second line before looking back at the first. You may be able to
 
 The first comparison puts one typo in every eligible word. A typo here means a missing, extra, replaced, or swapped letter. A separate stress test puts three typos in selected words, increasing the affected share from 0% to 40%, 80%, and 100%. Numbers and the final answer instruction stay intact.
 
-Here's that same opening at the harshest setting:
+Here are two full question texts from the harshest setting: three typos per word. Can you decipher what they're asking?
 
-> **Three typos per word:** tSrt wisth 15. Pefgozm thqee kstep itn rwdef…
+> tSrt wisth 15. Pefgozm thqee kstep itn rwdef, updatayng qtge nulmhber aftzre asch ftesp: uMttipy y 3. NA 4. kA 7. Muntigly vbby 5. eMltioly hbby 5. jda 3. Zat scb te fvnal numbprh?
 
-My intuition is that many readers would move from slow reading to puzzle-solving here. Further along, this prompt turns “Add 4. Add 7.” into “NA 4. kA 7.” Context might suggest the intended instructions, but seeing the clean version makes that reconstruction much easier.
+**GPT-6.2 Astra and Claude Opus 5.5 both returned 1403, the correct answer.**
+
+> Inidifll, A=7, B=11, C=2. Ezxute tiehs asgsnwents caijn nrdr, lawsa uig ucrwkent hqluyes. Pept C t A zuas B. Soe B  A niuls C. t B cn A su C. Lde C w A kimnuh B. Syl C tg B lvp A. Fta A tvo C sfpflus B. Sie B h A umixbnus C. Wfhl ss fh aibnl avaleg pouf A?
+
+**GPT-6.2 Astra and Claude Opus 5.5 both returned 57, the correct answer.**
+
+Both also included the unchanged instruction: “Reply with only the final integer, without explanation.” These are selected successful examples from the saved runs. I'll leave you to judge how easily you could read them.
 
 These are deliberate stress tests, not estimates of how often people mistype. “40%” in the severe test means three typos in roughly four out of every ten eligible words—not a few stray keystrokes.
 
