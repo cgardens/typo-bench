@@ -6,8 +6,7 @@ A dependency-free Python runner with fixed questions and exact replay plans.
 Connect a Codex/ChatGPT or Claude Code subscription, an OpenRouter key, or your own
 model adapter. Quick-start commands run offline.
 
-Read the [blog post](https://blog.cgardens.dev/p/typo-bench), browse the
-[article source](docs/article.md), or jump to [past findings](#past-findings).
+Read the [blog post](https://blog.cgardens.dev/p/typo-bench) or jump to [past findings](#past-findings).
 
 ## Quick start: no account, no model calls
 
